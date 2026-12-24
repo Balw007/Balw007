@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="assets/banner-narrow.svg"><img src="assets/banner.svg" alt="Balwinder Singh Labana, GenAI and AI/ML fresher. B.Tech in AI and Data Science 2026, Navi Mumbai. Open to full-time roles and paid internships in Mumbai, Pune or remote." width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/banner-narrow.svg"><img src="assets/banner.svg" alt="Balwinder Singh Labana, AI and Data Science fresher. B.Tech in AI and Data Science 2026, Navi Mumbai. Open to full-time roles and paid internships in Mumbai, Pune or remote." width="100%"></picture>
 
 <p>
 <a href="https://balw007.github.io"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="150"></a>
