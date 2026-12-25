@@ -23,4 +23,4 @@
 
 ## Skills
 
-<picture><source media="(max-width: 600px)" srcset="assets/skills-narrow.svg"><img src="assets/skills.svg" alt="Python, SQL, JavaScript, TypeScript, LLMs, RAG, agents, embeddings, prompt engineering, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, FastAPI, Node.js, Next.js, SQLite, Docker, Git, pytest" width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/skills-narrow.svg"><img src="assets/skills.svg" alt="Python, SQL, JavaScript, TypeScript, LLMs, RAG, Agents, Agentic AI, Embeddings, Prompt engineering, Hybrid search, Reranking, Semantic search, Answer checking, NLP, Transformers, Hugging Face, LangChain, LangGraph, LlamaIndex, Vector databases, Fine-tuning, Ollama, Anthropic API, OpenAI API, Model Context Protocol, OCR, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, Computer vision, CNN, Deep learning, Image preprocessing, Model evaluation, Predictive modelling, SMOTE, Data quality pipelines, Streamlit, Power BI, FastAPI, Node.js, Next.js, SQLite, Docker, Git, GitHub, pytest, REST APIs, AWS, n8n, Workflow automation" width="100%"></picture>
