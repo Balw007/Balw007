@@ -17,6 +17,7 @@
 <p align="center">
 <a href="https://github.com/Balw007/Nyaay-Ai-Legal-Assistant"><img src="assets/card-nyaay.svg" alt="Nyaay: Search Supreme Court and High Court judgments for Indian advocates, with citation checks, on local LLMs through Ollama. Python · FastAPI · Next.js · RAG" width="400"></a>
 <a href="https://github.com/Balw007/Smart-Roster-System"><img src="assets/card-roster.svg" alt="Smart Roster System: Plans monthly staff schedules and flags shortages. Node.js · SQLite · Docker" width="400"></a>
+<a href="https://github.com/Balw007/Data-Checkup"><img src="assets/card-datacheckup.svg" alt="DataCheckup: Finds what is wrong in a spreadsheet and explains it in plain English. Live demo and tests on GitHub. Python · FastAPI · pandas" width="400"></a>
 <img src="assets/card-sepguard.svg" alt="SepGuard: Adaptive data-quality repair for sepsis classification. Python · scikit-learn" width="400">
 <img src="assets/card-solwave.svg" alt="Sol Wave: Hotspot detection in thermal images of solar panels with a CNN. PyTorch · TensorFlow" width="400">
 </p>
