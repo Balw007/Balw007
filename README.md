@@ -16,7 +16,7 @@
 
 <table align="center" width="100%">
 <tr>
-<td align="center" width="50%"><a href="https://github.com/Balw007/Nyaay-Ai-Legal-Assistant"><img src="assets/card-nyaay.svg" alt="Nyaay: Search Supreme Court and High Court judgments for Indian advocates, with citation checks, on local LLMs through Ollama. Python · FastAPI · Next.js · RAG" width="100%"></a></td>
+<td align="center" width="50%"><a href="https://github.com/Balw007/Nyaay-Ai-Legal-Assistant"><img src="assets/card-nyaay.svg" alt="Nyaay: The AI workspace for Indian lawyers. Research, check citations, draft and more. Python · FastAPI · Next.js · RAG" width="100%"></a></td>
 <td align="center" width="50%"><a href="https://github.com/Balw007/intraday-truth-checker"><img src="assets/card-intraday.svg" alt="Intraday Truth Checker: Tests intraday trading rules on NSE shares after costs. No real orders. Python · backtesting · pytest" width="100%"></a></td>
 </tr>
 <tr>
