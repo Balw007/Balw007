@@ -21,10 +21,11 @@
 </tr>
 <tr>
 <td align="center" width="50%"><a href="https://github.com/Balw007/Smart-Roster-System"><img src="assets/card-roster.svg" alt="Smart Roster System: Plans monthly staff schedules and flags shortages. Node.js · SQLite · Docker" width="100%"></a></td>
-<td align="center" width="50%"><img src="assets/card-sepguard.svg" alt="SepGuard: Adaptive data-quality repair for sepsis classification. Python · scikit-learn" width="100%"></td>
+<td align="center" width="50%"><a href="https://github.com/Balw007/sepsis"><img src="assets/card-sepsis.svg" alt="Sepsis: Early sepsis prediction, tested on unseen patients. Python · scikit-learn · pandas" width="100%"></a></td>
 </tr>
 <tr>
-<td align="center" colspan="2"><img src="assets/card-solwave.svg" alt="Sol Wave: Hotspot detection in thermal images of solar panels with a CNN. PyTorch · TensorFlow" width="50%"></td>
+<td align="center" width="50%"><img src="assets/card-solwave.svg" alt="Sol Wave: Hotspot detection in thermal images of solar panels with a CNN. PyTorch · TensorFlow" width="100%"></td>
+<td align="center" width="50%"><img src="assets/card-intraday.svg" alt="Intraday Truth Checker: Tests intraday trading rules on NSE shares after costs. No real orders. Python · backtesting · pytest" width="100%"></td>
 </tr>
 </table>
 
